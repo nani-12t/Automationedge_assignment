@@ -29,12 +29,6 @@ html, body {
   -ms-overflow-style: none; /* IE and Edge */
 }
 
-/* Smooth scroll for in-page anchors */
-html { scroll-behavior: smooth; }
-
-/* Offset targets to account for sticky header */
-#community, #pricing, #enterprise { scroll-margin-top: 90px; }
-
 /* Hide scrollbar for Chrome, Safari and Opera */
 ::-webkit-scrollbar {
   display: none;
@@ -48,7 +42,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.25);
+  background: rgba(0, 0, 0, 0.12);
   z-index: -1;
 }
 
@@ -65,18 +59,12 @@ body::before {
 html::after {
   content: '';
   position: fixed;
-  top: 200px;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-image: url('/gradient-optimized.webp');
+  inset: 0;
   background-size: 180% 180%;
   background-position: center 46%;
   background-repeat: no-repeat;
   pointer-events: none;
   z-index: -4;
-  transform-origin: center center;
-  transform: rotate(var(--bg-rotation, 180deg)) scale(1.1);
 }
 
 /* -------------------------------------------------
@@ -169,8 +157,11 @@ body::after {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(120% 70% at 50% 42%, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.14) 74%, rgba(0,0,0,0.30) 100%),
-    linear-gradient(to top, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.12) 26%, rgba(0,0,0,0.0) 56%);
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.10'/%3E%3C/svg%3E") left top / 100px 100px repeat,
+    radial-gradient(120% 70% at 50% 42%, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.10) 74%, rgba(0,0,0,0.20) 100%),
+    linear-gradient(to top, rgba(0,0,0,0.16) 0%, rgba(0,0,0,0.08) 26%, rgba(0,0,0,0.0) 56%);
+  background-blend-mode: overlay, normal, normal;
+  mix-blend-mode: normal;
   z-index: 0;
 }
 
@@ -181,8 +172,8 @@ body::after {
   position: absolute;
   inset: 0;
   background-image: url('/gradient-optimized.webp');
-  background-size: 180% 180%;
-  background-position: center 46%;
+  background-size: 300% 300%;
+  background-position: center 68%;
   background-repeat: no-repeat;
   z-index: -1;
 }

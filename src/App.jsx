@@ -59,8 +59,8 @@ export default function App() {
       </header>
 
       {/* ────────────────────── Hero ────────────────────── */}
-      <section className="relative overflow-hidden hero-vignette fade-bottom min-h-[90vh] md:min-h-screen">
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 flex items-center justify-center">
+      <section className="relative overflow-hidden hero-vignette hero-bg fade-bottom min-h-[90vh] md:min-h-screen">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-32 flex items-center justify-center">
           <div className="text-center">
             {/* Badge */}
             <button 
@@ -71,13 +71,13 @@ export default function App() {
               Start Chatting
             </button>
 
-            <h1 className="text-5xl sm:text-6xl md:text-7xl text-black font-extrabold tracking-tight">
+            <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight">
               Build something{" "}
-              <span className="inline-block bg-gradient-to-r from-purple-600 to-pink-900 bg-clip-text text-transparent">
+              <span className="inline-block bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">
                 Lovable
               </span>
             </h1>
-            <p className="mt-4 font-bold text-black max-w-2xl mx-auto text-lg ">
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-gray-200">
               Create apps and websites by chatting with AI
             </p>
 
@@ -102,7 +102,7 @@ export default function App() {
 
       {/* ────────────────────── Community Section ────────────────────── */}
       <section id="community" className="py-15">
-        <div className="bg-black w-[96%] max-w-9xl mx-auto px-2 sm:px-4">
+        <div className=" w-[96%] max-w-9xl mx-auto px-2 sm:px-4">
           <div className="panel">
             <ProjectsGrid />
           </div>
@@ -111,14 +111,14 @@ export default function App() {
 
       {/* ────────────────────── Pricing Section ──────────────────────── */}
       <section id="pricing" className="py-17">
-        <div className="max-w-7xl bg-black mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8">
           <div className="panel p-6 sm:p-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-extrabold">Pricing</h2>
             <p className="text-gray-400 mt-2">Simple plans that scale with you</p>
           </div>
 
-          <div className="grid grid-cols-1 bg-black md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Free */}
             <div className="rounded-2xl bg-[#0B0D12] border border-white/10 p-6">
               <h3 className="text-xl font-semibold mb-1">Starter</h3>
@@ -165,7 +165,7 @@ export default function App() {
 
       {/* ────────────────────── Enterprise Section ───────────────────── */}
       <section id="enterprise" className="py-20">
-        <div className="max-w-7xl bg-black mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="panel p-6 sm:p-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div className="rounded-2xl bg-[#0B0D12] border border-white/10 p-8">
